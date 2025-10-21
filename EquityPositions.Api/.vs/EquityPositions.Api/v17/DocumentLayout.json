@@ -1,0 +1,295 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\HP\\OneDrive\\Desktop\\equitypositions.api-main\\equitypositions.api-main\\EquityPositions.Api\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{5F985258-D961-06FD-C2A4-848A49FDAD75}|EquityPositions.Api.csproj|c:\\users\\hp\\onedrive\\desktop\\equitypositions.api-main\\equitypositions.api-main\\equitypositions.api\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{5F985258-D961-06FD-C2A4-848A49FDAD75}|EquityPositions.Api.csproj|solutionrelative:properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5F985258-D961-06FD-C2A4-848A49FDAD75}|EquityPositions.Api.csproj|c:\\users\\hp\\onedrive\\desktop\\equitypositions.api-main\\equitypositions.api-main\\equitypositions.api\\controllers\\equitypositionscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5F985258-D961-06FD-C2A4-848A49FDAD75}|EquityPositions.Api.csproj|solutionrelative:controllers\\equitypositionscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5F985258-D961-06FD-C2A4-848A49FDAD75}|EquityPositions.Api.csproj|c:\\users\\hp\\onedrive\\desktop\\equitypositions.api-main\\equitypositions.api-main\\equitypositions.api\\services\\concrete\\equitypositionservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5F985258-D961-06FD-C2A4-848A49FDAD75}|EquityPositions.Api.csproj|solutionrelative:services\\concrete\\equitypositionservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5F985258-D961-06FD-C2A4-848A49FDAD75}|EquityPositions.Api.csproj|c:\\users\\hp\\onedrive\\desktop\\equitypositions.api-main\\equitypositions.api-main\\equitypositions.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{5F985258-D961-06FD-C2A4-848A49FDAD75}|EquityPositions.Api.csproj|solutionrelative:appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5F985258-D961-06FD-C2A4-848A49FDAD75}|EquityPositions.Api.csproj|c:\\users\\hp\\onedrive\\desktop\\equitypositions.api-main\\equitypositions.api-main\\equitypositions.api\\bootstrapper\\serviceregistrar.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5F985258-D961-06FD-C2A4-848A49FDAD75}|EquityPositions.Api.csproj|solutionrelative:bootstrapper\\serviceregistrar.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5F985258-D961-06FD-C2A4-848A49FDAD75}|EquityPositions.Api.csproj|c:\\users\\hp\\onedrive\\desktop\\equitypositions.api-main\\equitypositions.api-main\\equitypositions.api\\repositories\\transactionrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5F985258-D961-06FD-C2A4-848A49FDAD75}|EquityPositions.Api.csproj|solutionrelative:repositories\\transactionrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5F985258-D961-06FD-C2A4-848A49FDAD75}|EquityPositions.Api.csproj|c:\\users\\hp\\onedrive\\desktop\\equitypositions.api-main\\equitypositions.api-main\\equitypositions.api\\dtos\\equityposition.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5F985258-D961-06FD-C2A4-848A49FDAD75}|EquityPositions.Api.csproj|solutionrelative:dtos\\equityposition.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5F985258-D961-06FD-C2A4-848A49FDAD75}|EquityPositions.Api.csproj|c:\\users\\hp\\onedrive\\desktop\\equitypositions.api-main\\equitypositions.api-main\\equitypositions.api\\dtos\\equitypositions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5F985258-D961-06FD-C2A4-848A49FDAD75}|EquityPositions.Api.csproj|solutionrelative:dtos\\equitypositions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5F985258-D961-06FD-C2A4-848A49FDAD75}|EquityPositions.Api.csproj|c:\\users\\hp\\onedrive\\desktop\\equitypositions.api-main\\equitypositions.api-main\\equitypositions.api\\equitypositions\\api\\dtos\\transactionrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5F985258-D961-06FD-C2A4-848A49FDAD75}|EquityPositions.Api.csproj|solutionrelative:equitypositions\\api\\dtos\\transactionrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5F985258-D961-06FD-C2A4-848A49FDAD75}|EquityPositions.Api.csproj|c:\\users\\hp\\onedrive\\desktop\\equitypositions.api-main\\equitypositions.api-main\\equitypositions.api\\models\\configurationsetting.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5F985258-D961-06FD-C2A4-848A49FDAD75}|EquityPositions.Api.csproj|solutionrelative:models\\configurationsetting.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5F985258-D961-06FD-C2A4-848A49FDAD75}|EquityPositions.Api.csproj|c:\\users\\hp\\onedrive\\desktop\\equitypositions.api-main\\equitypositions.api-main\\equitypositions.api\\models\\transactions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5F985258-D961-06FD-C2A4-848A49FDAD75}|EquityPositions.Api.csproj|solutionrelative:models\\transactions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5F985258-D961-06FD-C2A4-848A49FDAD75}|EquityPositions.Api.csproj|c:\\users\\hp\\onedrive\\desktop\\equitypositions.api-main\\equitypositions.api-main\\equitypositions.api\\repositories\\configurationrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5F985258-D961-06FD-C2A4-848A49FDAD75}|EquityPositions.Api.csproj|solutionrelative:repositories\\configurationrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5F985258-D961-06FD-C2A4-848A49FDAD75}|EquityPositions.Api.csproj|c:\\users\\hp\\onedrive\\desktop\\equitypositions.api-main\\equitypositions.api-main\\equitypositions.api\\repositories\\sqlserverconnectionfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5F985258-D961-06FD-C2A4-848A49FDAD75}|EquityPositions.Api.csproj|solutionrelative:repositories\\sqlserverconnectionfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5F985258-D961-06FD-C2A4-848A49FDAD75}|EquityPositions.Api.csproj|c:\\users\\hp\\onedrive\\desktop\\equitypositions.api-main\\equitypositions.api-main\\equitypositions.api\\services\\concrete\\positioncalculator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5F985258-D961-06FD-C2A4-848A49FDAD75}|EquityPositions.Api.csproj|solutionrelative:services\\concrete\\positioncalculator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5F985258-D961-06FD-C2A4-848A49FDAD75}|EquityPositions.Api.csproj|c:\\users\\hp\\onedrive\\desktop\\equitypositions.api-main\\equitypositions.api-main\\equitypositions.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5F985258-D961-06FD-C2A4-848A49FDAD75}|EquityPositions.Api.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\MSBuild\\Current\\Bin\\amd64\\Microsoft.Common.CurrentVersion.targets||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 6,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "EquityPositionsController.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\OneDrive\\Desktop\\equitypositions.api-main\\equitypositions.api-main\\EquityPositions.Api\\Controllers\\EquityPositionsController.cs",
+              "RelativeDocumentMoniker": "Controllers\\EquityPositionsController.cs",
+              "ToolTip": "C:\\Users\\HP\\OneDrive\\Desktop\\equitypositions.api-main\\equitypositions.api-main\\EquityPositions.Api\\Controllers\\EquityPositionsController.cs",
+              "RelativeToolTip": "Controllers\\EquityPositionsController.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAAAAwB4AAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-18T08:12:19.634Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ServiceRegistrar.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\OneDrive\\Desktop\\equitypositions.api-main\\equitypositions.api-main\\EquityPositions.Api\\Bootstrapper\\ServiceRegistrar.cs",
+              "RelativeDocumentMoniker": "Bootstrapper\\ServiceRegistrar.cs",
+              "ToolTip": "C:\\Users\\HP\\OneDrive\\Desktop\\equitypositions.api-main\\equitypositions.api-main\\EquityPositions.Api\\Bootstrapper\\ServiceRegistrar.cs",
+              "RelativeToolTip": "Bootstrapper\\ServiceRegistrar.cs",
+              "ViewState": "AgIAAAEAAAAAMzMzMzMwwBUAAABWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-18T09:40:00.537Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Transactions.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\OneDrive\\Desktop\\equitypositions.api-main\\equitypositions.api-main\\EquityPositions.Api\\Models\\Transactions.cs",
+              "RelativeDocumentMoniker": "Models\\Transactions.cs",
+              "ToolTip": "C:\\Users\\HP\\OneDrive\\Desktop\\equitypositions.api-main\\equitypositions.api-main\\EquityPositions.Api\\Models\\Transactions.cs",
+              "RelativeToolTip": "Models\\Transactions.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-18T14:22:44.676Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "EquityPositionService.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\OneDrive\\Desktop\\equitypositions.api-main\\equitypositions.api-main\\EquityPositions.Api\\Services\\Concrete\\EquityPositionService.cs",
+              "RelativeDocumentMoniker": "Services\\Concrete\\EquityPositionService.cs",
+              "ToolTip": "C:\\Users\\HP\\OneDrive\\Desktop\\equitypositions.api-main\\equitypositions.api-main\\EquityPositions.Api\\Services\\Concrete\\EquityPositionService.cs",
+              "RelativeToolTip": "Services\\Concrete\\EquityPositionService.cs",
+              "ViewState": "AgIAADgAAAAAAAAAAAAEwEAAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-18T14:24:09.063Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\HP\\OneDrive\\Desktop\\equitypositions.api-main\\equitypositions.api-main\\EquityPositions.Api\\appsettings.json",
+              "RelativeDocumentMoniker": "appsettings.json",
+              "ToolTip": "C:\\Users\\HP\\OneDrive\\Desktop\\equitypositions.api-main\\equitypositions.api-main\\EquityPositions.Api\\appsettings.json",
+              "RelativeToolTip": "appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-10-18T08:36:47.299Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "C:\\Users\\HP\\OneDrive\\Desktop\\equitypositions.api-main\\equitypositions.api-main\\EquityPositions.Api\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "Properties\\launchSettings.json",
+              "ToolTip": "C:\\Users\\HP\\OneDrive\\Desktop\\equitypositions.api-main\\equitypositions.api-main\\EquityPositions.Api\\Properties\\launchSettings.json",
+              "RelativeToolTip": "Properties\\launchSettings.json",
+              "ViewState": "AgIAABQAAAAAAAAAAAAIwCAAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-10-18T08:09:34.386Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "ConfigurationSetting.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\OneDrive\\Desktop\\equitypositions.api-main\\equitypositions.api-main\\EquityPositions.Api\\Models\\ConfigurationSetting.cs",
+              "RelativeDocumentMoniker": "Models\\ConfigurationSetting.cs",
+              "ToolTip": "C:\\Users\\HP\\OneDrive\\Desktop\\equitypositions.api-main\\equitypositions.api-main\\EquityPositions.Api\\Models\\ConfigurationSetting.cs",
+              "RelativeToolTip": "Models\\ConfigurationSetting.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-18T14:23:01.466Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "TransactionRepository.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\OneDrive\\Desktop\\equitypositions.api-main\\equitypositions.api-main\\EquityPositions.Api\\Repositories\\TransactionRepository.cs",
+              "RelativeDocumentMoniker": "Repositories\\TransactionRepository.cs",
+              "ToolTip": "C:\\Users\\HP\\OneDrive\\Desktop\\equitypositions.api-main\\equitypositions.api-main\\EquityPositions.Api\\Repositories\\TransactionRepository.cs",
+              "RelativeToolTip": "Repositories\\TransactionRepository.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-18T18:43:11.91Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "EquityPosition.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\OneDrive\\Desktop\\equitypositions.api-main\\equitypositions.api-main\\EquityPositions.Api\\Dtos\\EquityPosition.cs",
+              "RelativeDocumentMoniker": "Dtos\\EquityPosition.cs",
+              "ToolTip": "C:\\Users\\HP\\OneDrive\\Desktop\\equitypositions.api-main\\equitypositions.api-main\\EquityPositions.Api\\Dtos\\EquityPosition.cs",
+              "RelativeToolTip": "Dtos\\EquityPosition.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-18T08:06:31.369Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "EquityPositions.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\OneDrive\\Desktop\\equitypositions.api-main\\equitypositions.api-main\\EquityPositions.Api\\Dtos\\EquityPositions.cs",
+              "RelativeDocumentMoniker": "Dtos\\EquityPositions.cs",
+              "ToolTip": "C:\\Users\\HP\\OneDrive\\Desktop\\equitypositions.api-main\\equitypositions.api-main\\EquityPositions.Api\\Dtos\\EquityPositions.cs",
+              "RelativeToolTip": "Dtos\\EquityPositions.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-18T14:23:48.221Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "TransactionRequest.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\OneDrive\\Desktop\\equitypositions.api-main\\equitypositions.api-main\\EquityPositions.Api\\EquityPositions\\Api\\Dtos\\TransactionRequest.cs",
+              "RelativeDocumentMoniker": "EquityPositions\\Api\\Dtos\\TransactionRequest.cs",
+              "ToolTip": "C:\\Users\\HP\\OneDrive\\Desktop\\equitypositions.api-main\\equitypositions.api-main\\EquityPositions.Api\\EquityPositions\\Api\\Dtos\\TransactionRequest.cs",
+              "RelativeToolTip": "EquityPositions\\Api\\Dtos\\TransactionRequest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-18T14:23:39.523Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "PositionCalculator.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\OneDrive\\Desktop\\equitypositions.api-main\\equitypositions.api-main\\EquityPositions.Api\\Services\\Concrete\\PositionCalculator.cs",
+              "RelativeDocumentMoniker": "Services\\Concrete\\PositionCalculator.cs",
+              "ToolTip": "C:\\Users\\HP\\OneDrive\\Desktop\\equitypositions.api-main\\equitypositions.api-main\\EquityPositions.Api\\Services\\Concrete\\PositionCalculator.cs",
+              "RelativeToolTip": "Services\\Concrete\\PositionCalculator.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAQwDIAAAA3AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-18T18:08:10.277Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "SqlServerConnectionFactory.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\OneDrive\\Desktop\\equitypositions.api-main\\equitypositions.api-main\\EquityPositions.Api\\Repositories\\SqlServerConnectionFactory.cs",
+              "RelativeDocumentMoniker": "Repositories\\SqlServerConnectionFactory.cs",
+              "ToolTip": "C:\\Users\\HP\\OneDrive\\Desktop\\equitypositions.api-main\\equitypositions.api-main\\EquityPositions.Api\\Repositories\\SqlServerConnectionFactory.cs",
+              "RelativeToolTip": "Repositories\\SqlServerConnectionFactory.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-18T18:43:34.718Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\OneDrive\\Desktop\\equitypositions.api-main\\equitypositions.api-main\\EquityPositions.Api\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\HP\\OneDrive\\Desktop\\equitypositions.api-main\\equitypositions.api-main\\EquityPositions.Api\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-18T08:35:33.115Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "ConfigurationRepository.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\OneDrive\\Desktop\\equitypositions.api-main\\equitypositions.api-main\\EquityPositions.Api\\Repositories\\ConfigurationRepository.cs",
+              "RelativeDocumentMoniker": "Repositories\\ConfigurationRepository.cs",
+              "ToolTip": "C:\\Users\\HP\\OneDrive\\Desktop\\equitypositions.api-main\\equitypositions.api-main\\EquityPositions.Api\\Repositories\\ConfigurationRepository.cs",
+              "RelativeToolTip": "Repositories\\ConfigurationRepository.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAlwCAAAABEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-18T18:43:46.441Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Microsoft.Common.CurrentVersion.targets",
+              "DocumentMoniker": "C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\MSBuild\\Current\\Bin\\amd64\\Microsoft.Common.CurrentVersion.targets",
+              "RelativeDocumentMoniker": "..\\..\\..\\..\\..\\..\\..\\Program Files\\Microsoft Visual Studio\\2022\\Community\\MSBuild\\Current\\Bin\\amd64\\Microsoft.Common.CurrentVersion.targets",
+              "ToolTip": "C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\MSBuild\\Current\\Bin\\amd64\\Microsoft.Common.CurrentVersion.targets",
+              "RelativeToolTip": "..\\..\\..\\..\\..\\..\\..\\Program Files\\Microsoft Visual Studio\\2022\\Community\\MSBuild\\Current\\Bin\\amd64\\Microsoft.Common.CurrentVersion.targets",
+              "ViewState": "AgIAAAgVAAAAAAAAAAAgwBEVAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003801|",
+              "WhenOpened": "2025-10-18T08:05:40.311Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

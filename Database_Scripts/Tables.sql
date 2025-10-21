@@ -1,0 +1,46 @@
+USE [Equity]
+GO
+
+/****** Object:  Table [dbo].[TRANSACTIONS]    Script Date: 21-10-2025 13:11:33 ******/
+SET ANSI_NULLS ON
+GO
+
+SET QUOTED_IDENTIFIER ON
+GO
+
+CREATE TABLE [dbo].[TRANSACTIONS](
+	[ID_TRANSACTION] [int] IDENTITY(1,1) NOT NULL,
+	[ID_TRADE] [int] NOT NULL,
+	[NUM_VERSION] [int] NOT NULL,
+	[CDE_SYMBOL] [varchar](50) NOT NULL,
+	[NUM_QTY] [bigint] NOT NULL,
+	[TYP_ACTION] [char](1) NOT NULL,
+	[ID_ORDER_TYPE] [int] NOT NULL,
+PRIMARY KEY CLUSTERED 
+(
+	[ID_TRANSACTION] ASC
+)WITH (PAD_INDEX = OFF, STATISTICS_NORECOMPUTE = OFF, IGNORE_DUP_KEY = OFF, ALLOW_ROW_LOCKS = ON, ALLOW_PAGE_LOCKS = ON, OPTIMIZE_FOR_SEQUENTIAL_KEY = OFF) ON [PRIMARY]
+) ON [PRIMARY]
+GO
+
+
+--------------------------------------------
+
+USE [Equity]
+GO
+
+/****** Object:  Table [dbo].[TORDER_TYPE]    Script Date: 21-10-2025 13:11:12 ******/
+SET ANSI_NULLS ON
+GO
+
+SET QUOTED_IDENTIFIER ON
+GO
+
+CREATE TABLE [dbo].[TORDER_TYPE](
+	[ID_ORDER_TYPE] [int] NOT NULL,
+	[TXT_ORDER_TYPE] [varchar](15) NOT NULL
+) ON [PRIMARY]
+GO
+
+
+----------------------------------------------
